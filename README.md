@@ -1,0 +1,1 @@
+A complete Desktop-based Hospital Management System built using Python, Tkinter, and SQLite. This application helps manage hospital operations such as patients, doctors, appointments, rooms, billing, and reports through an easy-to-use graphical interface.
